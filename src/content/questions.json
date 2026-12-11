@@ -1,0 +1,142 @@
+[
+  {
+    "id": "math-1",
+    "subject": "数学",
+    "prompt": "三角形的两个内角分别是 45° 和 65°，第三个角是多少？",
+    "options": ["70°", "80°", "60°"],
+    "answer": "70°"
+  },
+  {
+    "id": "math-2",
+    "subject": "数学",
+    "prompt": "若 3x + 5 = 20，x 等于多少？",
+    "options": ["4", "5", "6"],
+    "answer": "5"
+  },
+  {
+    "id": "math-3",
+    "subject": "数学",
+    "prompt": "半径为 3 的圆面积是多少？",
+    "options": ["6π", "3π", "9π"],
+    "answer": "9π"
+  },
+  {
+    "id": "math-4",
+    "subject": "数学",
+    "prompt": "掷一枚公平骰子，点数大于 4 的概率是多少？",
+    "options": ["1/3", "1/2", "1/6"],
+    "answer": "1/3"
+  },
+  {
+    "id": "math-5",
+    "subject": "数学",
+    "prompt": "等差数列 2、5、8、11 的下一项是多少？",
+    "options": ["13", "14", "15"],
+    "answer": "14"
+  },
+  {
+    "id": "math-6",
+    "subject": "数学",
+    "prompt": "直角三角形的两条直角边长为 6 和 8，斜边长是多少？",
+    "options": ["12", "14", "10"],
+    "answer": "10"
+  },
+  {
+    "id": "math-7",
+    "subject": "数学",
+    "prompt": "2 的 5 次方等于多少？",
+    "options": ["32", "16", "64"],
+    "answer": "32"
+  },
+  {
+    "id": "math-8",
+    "subject": "数学",
+    "prompt": "5、7、12 三个数的平均数是多少？",
+    "options": ["7", "8", "9"],
+    "answer": "8"
+  },
+  {
+    "id": "math-9",
+    "subject": "数学",
+    "prompt": "80 元的商品打八折后售价是多少？",
+    "options": ["72 元", "60 元", "64 元"],
+    "answer": "64 元"
+  },
+  {
+    "id": "math-10",
+    "subject": "数学",
+    "prompt": "正方体的棱长为 3 cm，体积是多少？",
+    "options": ["27 cm³", "9 cm³", "18 cm³"],
+    "answer": "27 cm³"
+  },
+  {
+    "id": "physics-1",
+    "subject": "物理",
+    "prompt": "雪橇匀速行驶 60 m，用时 5 s，速度是多少？",
+    "options": ["10 m/s", "12 m/s", "15 m/s"],
+    "answer": "12 m/s"
+  },
+  {
+    "id": "physics-2",
+    "subject": "物理",
+    "prompt": "2 kg 的物体受到 6 N 合力，加速度是多少？",
+    "options": ["12 m/s²", "2 m/s²", "3 m/s²"],
+    "answer": "3 m/s²"
+  },
+  {
+    "id": "physics-3",
+    "subject": "物理",
+    "prompt": "电阻为 4 Ω，两端电压为 12 V，电流是多少？",
+    "options": ["3 A", "48 A", "8 A"],
+    "answer": "3 A"
+  },
+  {
+    "id": "physics-4",
+    "subject": "物理",
+    "prompt": "光从太阳传到地球主要经过什么介质？",
+    "options": ["水", "真空", "玻璃"],
+    "answer": "真空"
+  },
+  {
+    "id": "physics-5",
+    "subject": "物理",
+    "prompt": "声波无法在哪种环境中传播？",
+    "options": ["空气", "钢铁", "真空"],
+    "answer": "真空"
+  },
+  {
+    "id": "physics-6",
+    "subject": "物理",
+    "prompt": "10 N 的力沿位移方向推动物体 3 m，做功多少？",
+    "options": ["30 J", "13 J", "3 J"],
+    "answer": "30 J"
+  },
+  {
+    "id": "physics-7",
+    "subject": "物理",
+    "prompt": "取 g = 10 N/kg，3 kg 礼物的重力是多少？",
+    "options": ["3 N", "30 N", "300 N"],
+    "answer": "30 N"
+  },
+  {
+    "id": "physics-8",
+    "subject": "物理",
+    "prompt": "质量为 200 g、体积为 100 cm³ 的物体密度是多少？",
+    "options": ["0.5 g/cm³", "20 g/cm³", "2 g/cm³"],
+    "answer": "2 g/cm³"
+  },
+  {
+    "id": "physics-9",
+    "subject": "物理",
+    "prompt": "一盏 5 W 的灯亮了 10 s，消耗多少电能？",
+    "options": ["50 J", "2 J", "15 J"],
+    "answer": "50 J"
+  },
+  {
+    "id": "physics-10",
+    "subject": "物理",
+    "prompt": "一个物体每秒振动 4 次，它的周期是多少？",
+    "options": ["4 s", "0.25 s", "2 s"],
+    "answer": "0.25 s"
+  }
+]

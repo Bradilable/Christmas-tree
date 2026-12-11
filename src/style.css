@@ -1,0 +1,253 @@
+:root {
+  font-family: system-ui, "Microsoft YaHei", sans-serif;
+  background: #092d26;
+  color: #fbf0d5;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  min-height: 100svh;
+  background: radial-gradient(ellipse at 72% 40%, #194238, transparent 54%);
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+button:focus-visible {
+  outline: 3px solid #ffdf87;
+  outline-offset: 4px;
+}
+.page {
+  max-width: 1160px;
+  margin: auto;
+  padding: 0 clamp(20px, 5vw, 72px) 36px;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 80px;
+  border-bottom: 1px solid #bba77159;
+  letter-spacing: 0.16em;
+  font-family: serif;
+}
+.brand {
+  font-size: 29px;
+  color: #e0c287;
+}
+main {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 6%;
+  align-items: center;
+  padding-top: clamp(32px, 7vh, 80px);
+}
+.date {
+  font:
+    13px Georgia,
+    serif;
+  letter-spacing: 0.26em;
+  color: #dac393;
+}
+.date b {
+  font-weight: 400;
+  border-left: 1px solid #ab9566;
+  padding-left: 10px;
+}
+h1 {
+  font:
+    500 clamp(52px, 6vw, 82px)/1.16 Georgia,
+    "Songti SC",
+    SimSun,
+    serif;
+  margin: 20px 0;
+}
+h1 em {
+  color: #e6ca90;
+  font-weight: 400;
+}
+p {
+  color: #d0d9cb;
+  line-height: 1.9;
+  max-width: 23em;
+}
+.primary,
+.answers button {
+  border: 0;
+  border-radius: 5px;
+  padding: 14px 23px;
+}
+.primary {
+  background: #f1d9a7;
+  color: #203e32;
+  font-weight: 650;
+  margin: 10px 0 27px;
+}
+.primary span {
+  margin-left: 22px;
+}
+.progress {
+  font-size: 13px;
+  color: #d4c5a6;
+  max-width: 230px;
+}
+.progress strong {
+  float: right;
+}
+.meter {
+  display: flex;
+  gap: 5px;
+  margin-top: 10px;
+}
+.meter i {
+  height: 4px;
+  background: #426054;
+  flex: 1;
+}
+.meter .filled {
+  background: #e4be74;
+}
+.scene {
+  position: relative;
+  border: 1px solid #a58f595e;
+  border-radius: 48% 48% 6px 6px;
+  background: #092d26;
+  padding: 4%;
+  box-shadow:
+    inset 0 0 0 7px #092d26,
+    inset 0 0 0 8px #b19a642a;
+}
+.tree {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  display: block;
+}
+.tree:disabled {
+  cursor: default;
+}
+.tree svg {
+  display: block;
+  width: 100%;
+}
+.corner {
+  position: absolute;
+  bottom: 10px;
+  color: #c4a878;
+}
+.tl {
+  left: 14px;
+}
+.br {
+  right: 14px;
+}
+.star {
+  fill: #365346;
+  stroke: #aa9e74;
+  stroke-width: 1.5;
+}
+.star.lit {
+  fill: #ffe39b;
+  stroke: #ffdf82;
+  filter: drop-shadow(0 0 9px #ffd26f);
+}
+.parcel {
+  animation: appear 0.4s ease-out;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(-7px);
+  }
+}
+dialog {
+  width: min(400px, 90vw);
+  color: #203e32;
+  background: #fcf4df;
+  border: 1px solid #c1ab79;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 20px 100px #051e19;
+}
+dialog::backdrop {
+  background: #031c17bd;
+}
+.dialog-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #54694e;
+}
+.dialog-head button {
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font-size: 26px;
+}
+.answers {
+  display: grid;
+  gap: 8px;
+}
+.answers button {
+  background: #e9e4cf;
+  color: #183e34;
+  text-align: left;
+}
+.answers button:hover {
+  background: #d9dfc8;
+}
+h2 {
+  font-size: 21px;
+  line-height: 1.5;
+}
+.sr {
+  position: absolute;
+  clip-path: inset(100%);
+}
+@media (max-width: 680px) {
+  header {
+    height: 50px;
+  }
+  main {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding-top: 18px;
+  }
+  .scene {
+    grid-row: 1;
+    width: min(100%, 350px);
+    justify-self: center;
+  }
+  .intro {
+    text-align: center;
+  }
+  .date {
+    display: none;
+  }
+  h1 {
+    font-size: 35px;
+    margin: 0;
+  }
+  h1 br {
+    display: none;
+  }
+  p {
+    margin: 8px auto;
+    font-size: 14px;
+  }
+  .primary {
+    margin: 5px 0 12px;
+  }
+  .progress {
+    margin: auto;
+    text-align: left;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+  }
+}
