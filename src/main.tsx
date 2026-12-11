@@ -46,7 +46,7 @@ function App() {
           <h1>
             {complete ? (
               <>
-                merry
+                merry{" "}
                 <br />
                 <em>Christmas</em>
               </>
