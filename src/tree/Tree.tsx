@@ -52,6 +52,34 @@ function Pine() {
   );
 }
 
+const bulbs = ["#ff927c", "#ffc765", "#9ee8ff", "#ffa6d4", "#a0efc8"];
+// Each strand is a quadratic curve. Sample that same curve to position its bulbs.
+function FairyLights() {
+  const strands = [
+    { y: 147, width: 30, drop: 18, count: 4 },
+    { y: 203, width: 57, drop: 30, count: 7 },
+    { y: 262, width: 86, drop: 38, count: 11 },
+    { y: 325, width: 119, drop: 48, count: 15 },
+  ];
+  return <g aria-hidden="true" pointerEvents="none">
+    {strands.map(({ y, width, drop, count }, row) => (
+      <g key={y} transform={`translate(210 ${y}) rotate(-7)`}>
+        <path d={`M ${-width} 0 Q 0 ${drop} ${width} 0`}
+          fill="none" stroke="#a89c65" strokeWidth="1.4" />
+        {Array.from({ length: count }, (_, i) => {
+          const t = (i + 0.5) / count;
+          const color = bulbs[(i + row) % bulbs.length];
+          return <g key={i} transform={`translate(${(2*t-1)*width} ${2*t*(1-t)*drop})`}>
+            <circle cy="2" r="5.5" fill={color} opacity=".18" />
+            <ellipse cy="2" rx="2.1" ry="3" fill={color} />
+            <circle cy="1.5" r=".8" fill="#fff5de" />
+          </g>;
+        })}
+      </g>
+    ))}
+  </g>;
+}
+
 export function Tree({ count }: { count: number }) {
   const lit = count === hooks.length;
   return (
@@ -79,6 +107,7 @@ export function Tree({ count }: { count: number }) {
       ))}
       <ellipse cx="210" cy="423" rx="115" ry="7" fill="#051e19" opacity=".6" />
       <Pine />
+      <FairyLights />
       <path
         d="M210 52l6 15 17 1-13 11 4 17-14-9-14 9 4-17-13-11 17-1Z"
         className={lit ? "star lit" : "star"}

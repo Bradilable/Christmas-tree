@@ -3,10 +3,11 @@ import assert from "node:assert/strict";
 import questions from "../src/content/questions.json" with { type: "json" };
 import { award, restore, giftGoal } from "../src/game/progress.ts";
 
-test("20 unique questions, ten per subject, with exactly one correct option", () => {
+test("20 distinct quantum mechanics questions with exactly one correct option", () => {
+  assert.equal(questions.length, 20);
   assert.equal(new Set(questions.map((q) => q.id)).size, 20);
-  for (const subject of ["数学", "物理"])
-    assert.equal(questions.filter((q) => q.subject === subject).length, 10);
+  assert.equal(new Set(questions.map((q) => q.prompt)).size, 20);
+  assert.ok(questions.every((q) => q.subject === "量子力学"));
   for (const q of questions)
     assert.equal(q.options.filter((o) => o === q.answer).length, 1);
 });
